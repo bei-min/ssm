@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.dao.TeamDao">
+    <!--    新增用户-->
+    <insert id="insert" parameterType="com.example.entity.Team">
+        insert into `team` (`username`, `compname`, `teamcnt`) values(#{team.username},#{team.compname},#{team.teamcnt})
+    </insert>
+<!--修改用户-->
+    <update id="update" parameterType="com.example.entity.Team">
+        update `team`
+        set `teamcnt`= #{team.teamcnt}
+        where `compname`= #{team.compname}
+    </update>
+    <!--    查询一个用户-->
+    <select id="selectByName" parameterType="String" resultType="com.example.entity.Team">
+        select *
+        from `team`
+        where `compname`= #{name}
+    </select>
+    <!--    删除一个用户-->
+    <delete id="deleteByName" parameterType="String">
+        delete
+        from `team`
+        where `username`= #{username}
+    </delete>
+    <!--    查询所有用户-->
+    <select id="TeamList" resultType="com.example.entity.Team">
+        select *
+        from `team`
+    </select>
+</mapper>

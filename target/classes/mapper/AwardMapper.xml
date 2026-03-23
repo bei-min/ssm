@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.dao.AwardDao">
+<!--    &lt;!&ndash;    新增竞赛&ndash;&gt;-->
+<!--    <insert id="insert" parameterType="com.example.entity.AwardDao">-->
+<!--        insert into award(`compname`, `username`, `type`, `range`, `level`)-->
+<!--        values(#{award.name},#{award.username},#{award.type},#{award.range},#{award.level})-->
+<!--    </insert>-->
+<!--&lt;!&ndash;修改竞赛&ndash;&gt;-->
+<!--    <update id="update" parameterType="com.example.entity.AwardDao">-->
+<!--        update award-->
+<!--        set level= #{award.level}-->
+<!--        where `compname` = #{award.compname}-->
+<!--    </update>-->
+<!--    &lt;!&ndash;    查询一个竞赛&ndash;&gt;-->
+<!--    <select id="selectByName" parameterType="String" resultType="com.example.entity.Award">-->
+<!--        select *-->
+<!--        from award-->
+<!--        where name= #{name}-->
+<!--    </select>-->
+<!--    &lt;!&ndash;    删除一个竞赛&ndash;&gt;-->
+<!--    <delete id="deleteByName" parameterType="String">-->
+<!--        delete-->
+<!--        from award-->
+<!--        where name= #{name}-->
+<!--    </delete>-->
+    <!--    查询所有竞赛-->
+    <select id="awardList" resultType="com.example.entity.Award">
+        select *
+        from award
+    </select>
+</mapper>
